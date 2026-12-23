@@ -1,4 +1,4 @@
 interface:
-  display_name: "Work Manual"
-  short_description: "Reliable office workflows with source traceability and checks"
-  default_prompt: "Use $work-manual to turn my meeting notes into an auditable to-do table with source IDs; mark missing fields as 待确认 and do not send anything."
+  display_name: "办公助手 · Work Manual"
+  short_description: "按需讲解办公步骤、处理文件或核对结果，保留来源和原件"
+  default_prompt: "请用 $work-manual 根据我的要求讲解做法、完成办公任务或审核现有结果。"
